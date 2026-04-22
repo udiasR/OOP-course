@@ -1,0 +1,46 @@
+package p5;
+
+public abstract class Person {
+	private String name;
+	private int age;
+	private Animal pet;
+	private boolean has = false;
+	
+	Person(String name, int age){
+		this.name = name;
+		this.age = age;
+	}
+	
+	
+	public void assignPet(Animal pet) {
+		this.pet = pet;
+		this.has = true;
+	}
+	
+	public void removePet() {
+		this.pet = Animal;
+		has = false;
+	}
+	
+	public boolean hasPet() {
+		return this.has;
+	}
+	
+	public void getOccupation() {
+		
+	}
+	
+	public String toString() {
+		
+	}
+	
+	public boolean equals() {
+		
+	}
+	
+	public int hashCode() {
+		
+	}
+	
+	
+}

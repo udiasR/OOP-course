@@ -1,0 +1,17 @@
+package p2;
+
+public class Rook extends Piece {
+	Position pos;
+	Color color;
+	
+	Rook(Color color, Position pos){
+		this.pos = pos;
+		this.color = color;
+	}
+	
+	
+	@Override
+	public boolean isLegalMove(Position b) {
+			
+	}
+}

@@ -1,0 +1,17 @@
+package p2;
+
+public class King extends Piece{
+	Position pos;
+	Color color;
+	
+	King(Color x, Position pos){
+		this.pos = pos;
+		this.color = color;
+	}
+	
+	
+	@Override
+	public boolean isLegalMove(Position b) {
+			
+	}
+}

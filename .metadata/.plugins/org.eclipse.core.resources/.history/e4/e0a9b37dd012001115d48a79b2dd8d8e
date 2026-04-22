@@ -1,0 +1,11 @@
+package p2;
+
+public class Knight extends Piece{
+	@Override
+	public boolean isLegalMove(Position b) {
+	// Check horizontal or vertical moves
+	}
+	// anything else you need, continue
+	//continue with other classes
+
+}

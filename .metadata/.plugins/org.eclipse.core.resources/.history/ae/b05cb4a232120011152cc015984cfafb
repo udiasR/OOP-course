@@ -1,0 +1,12 @@
+package p1B;
+
+public class Main {
+
+	public static void main(String[] args) {
+		LibraryItem first = Book("Исповедь. О жизни", "Лев Толстой", 1882, 288);
+		
+		first.getAuthor();
+
+	}
+
+}

@@ -1,0 +1,19 @@
+package p2;
+
+public class Position {
+	
+	private int y;
+	private char x;
+	
+	
+	public void setPos(int y, char x) {
+		this.y = y;
+		this.x = x;
+	}
+	
+	
+	public int getPos() {
+		return this.y + ' ' + this.x;
+	}
+	
+}

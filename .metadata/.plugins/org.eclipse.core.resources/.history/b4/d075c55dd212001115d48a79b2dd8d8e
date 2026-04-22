@@ -1,0 +1,17 @@
+package p2;
+
+public class Bishop extends Piece{
+	Position pos;
+	Color color;
+	
+	Bishop(Color x, Position pos){
+		this.pos = pos;
+		this.color = color;
+	}
+	
+	
+	@Override
+	public boolean isLegalMove(Position b) {
+			
+	}
+}

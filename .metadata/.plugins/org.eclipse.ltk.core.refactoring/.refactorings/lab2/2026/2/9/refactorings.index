@@ -1,0 +1,8 @@
+1771865731807	Delete element
+1771867780996	Rename package 'p1'
+1772015082223	Rename type 'Person'
+1772015547958	Rename type 'SavingAccount'
+1772086751438	Encapsulate field 'cnt, ...'
+1772086817003	Encapsulate field 'FREE_TRANSACTIONS, ...'
+1772090185789	Encapsulate field 'age, ...'
+1772090194237	Encapsulate field 'name, ...'

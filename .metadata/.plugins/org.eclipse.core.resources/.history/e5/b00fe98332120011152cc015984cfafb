@@ -1,0 +1,8 @@
+package p1B;
+
+public abstract class LibraryItem {
+	private String title;
+	private String author;
+	private int publicationYear;
+	
+}

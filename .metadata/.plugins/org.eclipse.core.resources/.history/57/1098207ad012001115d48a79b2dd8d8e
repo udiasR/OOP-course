@@ -1,0 +1,21 @@
+package p2;
+
+public class Board {
+	private Piece[][] board;
+	
+	{
+		this.board = new Piece[9][9];
+		board['a'][1] = new Rook();
+		board['b'][1] = new Knight();
+		board['c'][1] = new ();
+		board['d'][1] = new Rook();
+		board['e'][1] = new Rook();
+		board['f'][1] = new Rook();
+		board['g'][1] = new Rook();
+		board['h'][1] = new Rook();
+	}
+	public static void main(String[] args) {
+		
+	}
+
+}

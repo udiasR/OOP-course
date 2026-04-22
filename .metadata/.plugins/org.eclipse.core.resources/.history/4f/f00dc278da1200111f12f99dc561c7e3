@@ -1,0 +1,14 @@
+package p2;
+
+public class Pawn extends Piece{
+	
+	Pawn(Color x, Position pos){
+		super(x, pos);
+	}
+	
+	
+	@Override
+	public boolean isLegalMove(Position b) {
+			
+	}
+}
